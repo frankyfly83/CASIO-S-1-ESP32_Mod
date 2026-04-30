@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "casio_C1_Numpad")(type "KiCad")(uri "${KIPRJMOD}/casio_C1_Numpad.kicad_sym")(options "")(descr ""))
+)
